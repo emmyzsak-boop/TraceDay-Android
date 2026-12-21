@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DayTrace</string>
+    <string name="tracking_channel_name">DayTrace tracking</string>
+    <string name="tracking_channel_description">Tracking status while DayTrace location tracking is active</string>
+</resources>

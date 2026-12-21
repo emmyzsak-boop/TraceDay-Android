@@ -6,7 +6,6 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.location.Location
 import android.os.*
-import android.webkit.WebView
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import com.google.android.gms.location.*
@@ -61,4 +60,3 @@ class TrackingService : Service() {
     override fun onBind(intent:Intent?):IBinder?=null
     override fun onTaskRemoved(rootIntent:Intent?){super.onTaskRemoved(rootIntent)}
 }
-object LocationBus { @Volatile var webView: WebView?=null }

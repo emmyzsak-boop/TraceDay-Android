@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="daytrace_primary">#2563EB</color>
+    <color name="daytrace_primary_dark">#1D4ED8</color>
+    <color name="daytrace_accent">#10B981</color>
+    <color name="daytrace_background">#F8FAFC</color>
+</resources>
